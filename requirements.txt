@@ -1,0 +1,8 @@
+aiogram>=3.13,<4
+telethon>=1.36,<2
+SQLAlchemy[asyncio]>=2.0,<3
+aiosqlite>=0.20
+asyncpg>=0.29
+pydantic-settings>=2.7
+Pillow>=10
+ImageHash>=4.3
